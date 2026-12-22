@@ -1,576 +1,255 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Refined Art Solutions | Luxury Mirror Photo Zones, Photo Booths & Balloon Garlands</title>
-    <meta name="description" content="Saint Lucia's premier event studio. Experiential infinity mirror photo zones, open-frame illuminated cube stages, touchscreen photo booths with on-site prints, and bespoke balloon garlands.">
-    
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
-    
-    <!-- Typography -->
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
-        
-        .font-luxury { font-family: 'Cinzel', serif; }
-        body { font-family: 'Plus Jakarta Sans', sans-serif; }
-        
-        .gold-glow {
-            box-shadow: 0 0 25px rgba(212, 175, 55, 0.25);
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Refined Art Solutions | Luxury Mirror Photo Zones, Photo Booths &amp; Balloon Garlands</title>
+  <meta name="description" content="Saint Lucia's premier event studio. Experiential infinity mirror photo zones, open-frame illuminated cube stages, touchscreen photo booths with on-site prints, and bespoke balloon garlands.">
+  <link rel="canonical" href="https://www.refinedartsolutions.com/">
+  <meta name="theme-color" content="#0C0A09">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Refined Art Solutions">
+  <meta property="og:title" content="Refined Art Solutions | Mirror Photo Zones, Photo Booths &amp; Balloon Garlands">
+  <meta property="og:description" content="Mirror photo zones, touchscreen photo booths, balloon garlands and event decor across Saint Lucia.">
+  <meta property="og:url" content="https://www.refinedartsolutions.com/">
+  <meta property="og:image" content="https://www.refinedartsolutions.com/images/og-banner.jpg?v=1">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="assets/fonts/cormorant-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
 </head>
-<body class="bg-[#07090E] text-slate-100 antialiased selection:bg-[#D4AF37] selection:text-[#07090E]">
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
-    <!-- VIP Priority Ribbon -->
-    <div class="bg-gradient-to-r from-[#D4AF37] via-[#F3E5AB] to-[#D4AF37] text-[#07090E] text-[11px] sm:text-xs font-bold py-2.5 px-4 text-center tracking-widest uppercase">
-        ✨ Saint Lucia's Experiential Event Studio • WhatsApp: <a href="https://wa.me/17585208396" class="underline underline-offset-2 font-black">+1 (758) 520-8396</a> • Mirror Zones • Touchscreen Booths • Garlands
+  <header class="bar">
+    <div class="wrap bar-in">
+      <a class="mark" href="#top">Refined Art Solutions<small>Saint Lucia</small></a>
+      <nav id="nav" class="nav" aria-label="Main">
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn gold small" href="#book">Reserve</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="M4 5h16" /><path d="M4 12h16" /><path d="M4 19h16" /></svg><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg></button>
     </div>
+  </header>
 
-    <!-- Navigation Header -->
-    <nav class="sticky top-0 z-50 bg-[#07090E]/95 backdrop-blur-md border-b border-slate-800">
-        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-            <a href="#" class="flex items-center gap-3">
-                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-[#D4AF37] to-[#996515] text-[#07090E] flex items-center justify-center font-luxury font-bold text-xl shadow-lg">
-                    R
-                </div>
-                <div>
-                    <span class="font-luxury text-lg sm:text-xl font-bold tracking-wider text-white block">Refined Art Solutions</span>
-                    <span class="text-[9px] uppercase tracking-[0.25em] text-[#D4AF37] font-bold block -mt-0.5">Saint Lucia • Luxury Events</span>
-                </div>
-            </a>
-
-            <!-- Read Order Navigation -->
-            <div class="hidden lg:flex items-center gap-7 text-xs uppercase tracking-widest font-semibold text-slate-400">
-                <a href="#services" class="hover:text-[#D4AF37] transition">Services</a>
-                <a href="#portfolio" class="hover:text-[#D4AF37] transition">Portfolio</a>
-                <a href="#pricing" class="hover:text-[#D4AF37] transition">Pricing</a>
-                <a href="#contact" class="hover:text-[#D4AF37] transition">Contact</a>
-            </div>
-
-            <!-- Social Links & Reserve CTA -->
-            <div class="flex items-center gap-2 sm:gap-3">
-                <a href="https://instagram.com/refinedart758" target="_blank" title="Instagram" class="w-9 h-9 rounded-full bg-slate-800/80 border border-slate-700 flex items-center justify-center text-slate-300 hover:text-[#D4AF37] hover:border-[#D4AF37] transition text-sm">
-                    <i class="fa-brands fa-instagram"></i>
-                </a>
-                <a href="https://www.tiktok.com/@refinedart758" target="_blank" title="TikTok" class="w-9 h-9 rounded-full bg-slate-800/80 border border-slate-700 flex items-center justify-center text-slate-300 hover:text-[#D4AF37] hover:border-[#D4AF37] transition text-sm">
-                    <i class="fa-brands fa-tiktok"></i>
-                </a>
-                <a href="https://www.facebook.com/people/Fine-Art-758/100063749455320/" target="_blank" title="Facebook" class="w-9 h-9 rounded-full bg-slate-800/80 border border-slate-700 flex items-center justify-center text-slate-300 hover:text-[#D4AF37] hover:border-[#D4AF37] transition text-sm">
-                    <i class="fa-brands fa-facebook-f"></i>
-                </a>
-                <a href="#book" class="bg-[#D4AF37] hover:bg-[#F59E0B] text-[#07090E] font-bold text-xs uppercase tracking-wider px-4 py-2 sm:px-5 sm:py-2.5 rounded-full shadow-lg transition flex items-center gap-1.5">
-                    <i class="fa-solid fa-calendar-check text-xs"></i>
-                    <span>Reserve</span>
-                </a>
-            </div>
+  <main id="main">
+    <section class="hero" id="top">
+      <canvas class="sparks" aria-hidden="true"></canvas>
+      <div class="wrap hero-in">
+        <div class="hero-text">
+          <h1>Transforming moments into <em>living art.</em></h1>
+          <p class="lead">Mirror photo zones, touchscreen photo booths and grand balloon garlands, designed and set up for your event anywhere in Saint Lucia.</p>
+          <div class="acts">
+            <a class="btn gold" href="#book">Check date availability</a>
+            <a class="btn line" href="https://wa.me/17585208396?text=Hello%20Refined%20Art%20Solutions,%20I%20would%20like%20to%20inquire%20about%20booking%20for%20an%20upcoming%20event!" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" class="i brand" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>WhatsApp 520-8396</a>
+          </div>
+          <dl class="from">
+            <div><dt>Photo booths</dt><dd>from XCD $1,000</dd></div>
+            <div><dt>Mirror zones</dt><dd>from XCD $1,500</dd></div>
+          </dl>
         </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <header class="relative pt-16 pb-24 lg:pt-24 lg:pb-32 overflow-hidden bg-gradient-to-b from-[#0F172A]/40 via-[#07090E] to-[#07090E]">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                
-                <div class="lg:col-span-7 space-y-6">
-                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-900 border border-[#D4AF37]/40 text-[#D4AF37] text-xs font-semibold tracking-wider">
-                        <i class="fa-solid fa-star text-xs"></i>
-                        <span>Luxury Event Production Across Saint Lucia</span>
-                    </div>
-
-                    <h1 class="font-luxury text-4xl sm:text-6xl lg:text-7xl font-bold text-white leading-[1.08] tracking-tight">
-                        Transforming Moments Into <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#D4AF37] via-[#FFF3B0] to-[#D4AF37]">Living Art.</span>
-                    </h1>
-
-                    <p class="text-slate-400 text-base sm:text-lg leading-relaxed max-w-xl font-normal">
-                        Refined Art Solutions designs high-end event experiences. From our signature <strong>Infinity Mirror Boxes</strong> and <strong>Customizable Open-Frame Light Cubes</strong> to <strong>Touchscreen Photo Booths (with on-site prints)</strong> and <strong>Grand Balloon Garlands</strong>, we turn venues into photo spectacles.
-                    </p>
-
-                    <div class="pt-2 flex flex-col sm:flex-row gap-4">
-                        <a href="#book" class="bg-[#D4AF37] hover:bg-[#F59E0B] text-[#07090E] font-extrabold text-xs uppercase tracking-widest px-8 py-4 rounded-xl shadow-xl transition flex items-center justify-center gap-2">
-                            <span>Check Date Availability</span>
-                            <i class="fa-solid fa-arrow-right text-xs"></i>
-                        </a>
-                        <a href="https://wa.me/17585208396?text=Hello%20Refined%20Art%20Solutions,%20I%20would%20like%20to%20inquire%20about%20booking%20for%20an%20upcoming%20event!" target="_blank" class="bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs uppercase tracking-widest px-8 py-4 rounded-xl shadow-md transition flex items-center justify-center gap-2 border border-slate-700">
-                            <i class="fa-brands fa-whatsapp text-emerald-400 text-base"></i>
-                            <span>WhatsApp: 520-8396</span>
-                        </a>
-                    </div>
-
-                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-800/80">
-                        <div>
-                            <div class="text-xl sm:text-2xl font-bold text-[#D4AF37] font-luxury">XCD $1,000+</div>
-                            <div class="text-[11px] text-slate-500 uppercase tracking-wider font-semibold">Touchscreen Booths</div>
-                        </div>
-                        <div>
-                            <div class="text-xl sm:text-2xl font-bold text-[#D4AF37] font-luxury">XCD $1,500+</div>
-                            <div class="text-[11px] text-slate-500 uppercase tracking-wider font-semibold">Infinity Mirror Zones</div>
-                        </div>
-                        <div>
-                            <div class="text-xl sm:text-2xl font-bold text-white font-luxury">Prints</div>
-                            <div class="text-[11px] text-slate-500 uppercase tracking-wider font-semibold">Instant Keepsakes</div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="lg:col-span-5 relative">
-                    <div class="rounded-3xl overflow-hidden border-2 border-[#D4AF37]/30 shadow-2xl bg-slate-900 aspect-[4/5] relative">
-                        <img src="images/mirror-glam-couple.jpg" alt="Refined Art Solutions Luxury Mirror Zone" class="w-full h-full object-cover">
-                        <div class="absolute inset-0 bg-gradient-to-t from-[#07090E] via-transparent to-transparent"></div>
-                        <div class="absolute bottom-6 left-6 right-6 p-4 rounded-2xl bg-slate-900/90 backdrop-blur-md border border-slate-800">
-                            <span class="text-[10px] uppercase font-bold text-[#D4AF37] tracking-wider block">Featured Installation</span>
-                            <h4 class="text-sm font-bold text-white">Glitter & Glam Infinity Mirror Room</h4>
-                            <p class="text-xs text-slate-400 mt-1">Multi-angle reflection chamber with custom neon signs and disco spheres.</p>
-                        </div>
-                    </div>
-                </div>
-
+        <div class="cube">
+          <div class="stage">
+            <div class="tunnel" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="led">
+              <img src="images/web/mirror-glam-couple-960.webp" class="slide on" width="960" height="1200" alt="A couple posing among disco balls and silver balloons in a mirror photo zone" decoding="async" fetchpriority="high">
+              <img data-src="images/web/mirror-bosl-nexus-960.webp" class="slide" width="960" height="1200" alt="Mirror box with gold stars and black and gold balloons" decoding="async">
+              <img data-src="images/web/mirror-stlucia-patriot-960.webp" class="slide" width="960" height="1200" alt="Mirror box in blue, yellow, black and white at night" decoding="async">
+              <img data-src="images/web/mirror-christmas-box-960.webp" class="slide" width="960" height="1200" alt="Mirror box with red balloons, candy canes and presents" decoding="async">
             </div>
+            <div class="floor" aria-hidden="true">
+              <img src="images/web/mirror-glam-couple-960.webp" class="slide on" width="960" height="1200" alt="" decoding="async">
+              <img data-src="images/web/mirror-bosl-nexus-960.webp" class="slide" width="960" height="1200" alt="" decoding="async">
+              <img data-src="images/web/mirror-stlucia-patriot-960.webp" class="slide" width="960" height="1200" alt="" decoding="async">
+              <img data-src="images/web/mirror-christmas-box-960.webp" class="slide" width="960" height="1200" alt="" decoding="async">
+            </div>
+          </div>
+          <div class="themes" role="group" aria-label="Change the mirror theme">
+            <button type="button" data-led="#FF9ADB" aria-pressed="true" style="--c:#FF9ADB">Glitter &amp; Glam</button>
+            <button type="button" data-led="#FFD66B" aria-pressed="false" style="--c:#FFD66B">BOSL Nexus</button>
+            <button type="button" data-led="#73CBFF" aria-pressed="false" style="--c:#73CBFF">Echoes of Helen</button>
+            <button type="button" data-led="#FF7A70" aria-pressed="false" style="--c:#FF7A70">Holiday</button>
+            <button type="button" class="pause" aria-label="Pause animation"><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><rect x="14" y="3" width="5" height="18" rx="1" /><rect x="5" y="3" width="5" height="18" rx="1" /></svg><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></button>
+          </div>
         </div>
-    </header>
-
-    <!-- Services Overview (4 Core Pillars) -->
-    <section id="services" class="py-24 bg-[#0B1120] border-t border-slate-800">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="text-center max-w-2xl mx-auto mb-16 space-y-2">
-                <span class="text-xs font-bold uppercase tracking-widest text-[#D4AF37]">Primary Offerings</span>
-                <h2 class="font-luxury text-3xl sm:text-4xl font-bold text-white">Our 4 Core Signature Services</h2>
-                <p class="text-slate-400 text-xs sm:text-sm">Bespoke rental activations and luxury styling crafted for private galas, milestone parties, and corporate activations.</p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                
-                <!-- Service 1: Mirror Photo Zone -->
-                <div class="bg-slate-900/90 rounded-3xl p-7 border border-slate-800 hover:border-[#D4AF37]/50 transition duration-300 flex flex-col justify-between space-y-6">
-                    <div class="space-y-4">
-                        <div class="w-12 h-12 rounded-2xl bg-[#D4AF37]/10 text-[#D4AF37] flex items-center justify-center text-xl border border-[#D4AF37]/30">
-                            <i class="fa-solid fa-cube"></i>
-                        </div>
-                        <h3 class="font-luxury text-lg font-bold text-white">Mirror Photo Zone Rental</h3>
-                        <p class="text-slate-400 text-xs leading-relaxed">
-                            Our premier <strong>Infinity Mirror Box</strong> and open-reflection structures. Enclosed or open-air reflection chambers with customized interior themes, neon quotes, and ceiling-to-floor lighting.
-                        </p>
-                        <div class="pt-2 text-xs font-bold text-[#D4AF37]">
-                            Starts at XCD $1,500
-                        </div>
-                    </div>
-                    <a href="#book" class="w-full py-3 bg-slate-800 hover:bg-slate-700 text-white text-xs font-bold uppercase tracking-wider text-center rounded-xl transition border border-slate-700">
-                        Inquire Mirror Box
-                    </a>
-                </div>
-
-                <!-- Service 2: Touch Screen Photo Booth -->
-                <div class="bg-slate-900/90 rounded-3xl p-7 border border-slate-800 hover:border-[#D4AF37]/50 transition duration-300 flex flex-col justify-between space-y-6">
-                    <div class="space-y-4">
-                        <div class="w-12 h-12 rounded-2xl bg-[#D4AF37]/10 text-[#D4AF37] flex items-center justify-center text-xl border border-[#D4AF37]/30">
-                            <i class="fa-solid fa-camera-retro"></i>
-                        </div>
-                        <h3 class="font-luxury text-lg font-bold text-white">Touch Screen Photo Booth</h3>
-                        <p class="text-slate-400 text-xs leading-relaxed">
-                            Modern freestanding kiosks featuring animated RGB ring lights, HD touch displays, instant QR/SMS sharing, plus <strong>physical on-site photo printing options</strong> for guests.
-                        </p>
-                        <div class="pt-2 text-xs font-bold text-[#D4AF37]">
-                            Starts at XCD $1,000 (Prints Available)
-                        </div>
-                    </div>
-                    <a href="#book" class="w-full py-3 bg-slate-800 hover:bg-slate-700 text-white text-xs font-bold uppercase tracking-wider text-center rounded-xl transition border border-slate-700">
-                        Inquire Photo Booth
-                    </a>
-                </div>
-
-                <!-- Service 3: Balloon Garlands & Backdrops -->
-                <div class="bg-slate-900/90 rounded-3xl p-7 border border-slate-800 hover:border-[#D4AF37]/50 transition duration-300 flex flex-col justify-between space-y-6">
-                    <div class="space-y-4">
-                        <div class="w-12 h-12 rounded-2xl bg-[#D4AF37]/10 text-[#D4AF37] flex items-center justify-center text-xl border border-[#D4AF37]/30">
-                            <i class="fa-solid fa-circle-nodes"></i>
-                        </div>
-                        <h3 class="font-luxury text-lg font-bold text-white">Balloon Garlands & Walls</h3>
-                        <p class="text-slate-400 text-xs leading-relaxed">
-                            Bespoke organic balloon garlands, step-and-repeat frames, and stage backdrops. Designed in customized corporate or festive color palettes like our Gros Islet Youth Awards styling.
-                        </p>
-                        <div class="pt-2 text-xs font-bold text-[#D4AF37]">
-                            Custom Per Event Scale
-                        </div>
-                    </div>
-                    <a href="#book" class="w-full py-3 bg-slate-800 hover:bg-slate-700 text-white text-xs font-bold uppercase tracking-wider text-center rounded-xl transition border border-slate-700">
-                        Inquire Garlands
-                    </a>
-                </div>
-
-                <!-- Service 4: Event Decor & Staging -->
-                <div class="bg-slate-900/90 rounded-3xl p-7 border border-slate-800 hover:border-[#D4AF37]/50 transition duration-300 flex flex-col justify-between space-y-6">
-                    <div class="space-y-4">
-                        <div class="w-12 h-12 rounded-2xl bg-[#D4AF37]/10 text-[#D4AF37] flex items-center justify-center text-xl border border-[#D4AF37]/30">
-                            <i class="fa-solid fa-wand-magic-sparkles"></i>
-                        </div>
-                        <h3 class="font-luxury text-lg font-bold text-white">Full Event Decor</h3>
-                        <p class="text-slate-400 text-xs leading-relaxed">
-                            Comprehensive venue design: banquet dining runners, centerpiece lighting, stage archways, and corporate activation styling (e.g., LUCELEC Men's Day & BOSL Nexus).
-                        </p>
-                        <div class="pt-2 text-xs font-bold text-[#D4AF37]">
-                            Tailored Proposal
-                        </div>
-                    </div>
-                    <a href="#book" class="w-full py-3 bg-slate-800 hover:bg-slate-700 text-white text-xs font-bold uppercase tracking-wider text-center rounded-xl transition border border-slate-700">
-                        Inquire Event Decor
-                    </a>
-                </div>
-
-            </div>
-        </div>
+      </div>
     </section>
 
-    <!-- Visual Portfolio Gallery -->
-    <section id="portfolio" class="py-24 bg-[#07090E] border-t border-slate-800">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
-                <div>
-                    <span class="text-xs font-bold uppercase tracking-widest text-[#D4AF37]">Visual Excellence</span>
-                    <h2 class="font-luxury text-3xl sm:text-5xl font-bold text-white mt-2">Signature Installations</h2>
-                </div>
-                <p class="text-slate-400 text-xs max-w-md">
-                    Explore real photos from private VIP parties, corporate brand activations, and large gala productions across Saint Lucia.
-                </p>
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                
-                <!-- 1. Open Frame Light Cube (Setup & Architecture) -->
-                <div class="group relative rounded-2xl overflow-hidden aspect-[3/4] bg-slate-900 border border-slate-800">
-                    <img src="images/open-cube-stage.jpg" alt="Open-Frame Illuminated Cube Stage with reflective floor" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/95 via-black/30 to-transparent flex flex-col justify-end p-5">
-                        <span class="text-[9px] uppercase font-bold text-[#D4AF37] tracking-wider">Customizable Architecture</span>
-                        <h4 class="text-sm font-bold text-white mt-1">Open-Frame Light Cube</h4>
-                        <p class="text-[11px] text-slate-400">Open-sided 3D illuminated frame with mirror flooring. Fully customizable with any brand backdrop.</p>
-                    </div>
-                </div>
-
-                <!-- 2. Gros Islet Youth Awards Balloon Garland -->
-                <div class="group relative rounded-2xl overflow-hidden aspect-[3/4] bg-slate-900 border border-slate-800">
-                    <img src="images/event-gros-islet-awards.jpg" alt="Gros Islet Youth Awards Balloon Garland & Backdrop" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent flex flex-col justify-end p-5">
-                        <span class="text-[9px] uppercase font-bold text-[#D4AF37] tracking-wider">Balloon Garlands</span>
-                        <h4 class="text-sm font-bold text-white mt-1">Gros Islet Youth Awards</h4>
-                        <p class="text-[11px] text-slate-400">Black and chrome gold organic balloon garland with custom step-and-repeat wall.</p>
-                    </div>
-                </div>
-
-                <!-- 3. Couple at Mirror Zone -->
-                <div class="group relative rounded-2xl overflow-hidden aspect-[3/4] bg-slate-900 border border-slate-800">
-                    <img src="images/mirror-glam-couple.jpg" alt="Glitter & Glam Mirror Experience" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent flex flex-col justify-end p-5">
-                        <span class="text-[9px] uppercase font-bold text-[#D4AF37] tracking-wider">Mirror Zone</span>
-                        <h4 class="text-sm font-bold text-white mt-1">Glitter & Glam Gala</h4>
-                    </div>
-                </div>
-
-                <!-- 4. Photo Booth Station -->
-                <div class="group relative rounded-2xl overflow-hidden aspect-[3/4] bg-slate-900 border border-slate-800">
-                    <img src="images/photobooth-kiosk.jpg" alt="Touch Screen Photo Booth Station with RGB Ring Lights" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent flex flex-col justify-end p-5">
-                        <span class="text-[9px] uppercase font-bold text-[#D4AF37] tracking-wider">Touch Screen Booth</span>
-                        <h4 class="text-sm font-bold text-white mt-1">RGB Halo Stations</h4>
-                        <p class="text-[11px] text-slate-400">Live digital sharing + on-site physical photo printing available.</p>
-                    </div>
-                </div>
-
-                <!-- 5. BOSL Nexus Stage -->
-                <div class="group relative rounded-2xl overflow-hidden aspect-[3/4] bg-slate-900 border border-slate-800">
-                    <img src="images/mirror-bosl-nexus.jpg" alt="Bank of Saint Lucia Corporate Nexus Installation" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent flex flex-col justify-end p-5">
-                        <span class="text-[9px] uppercase font-bold text-[#D4AF37] tracking-wider">Corporate Branding</span>
-                        <h4 class="text-sm font-bold text-white mt-1">BOSL Nexus Event</h4>
-                    </div>
-                </div>
-
-                <!-- 6. National Day Theme Box -->
-                <div class="group relative rounded-2xl overflow-hidden aspect-[3/4] bg-slate-900 border border-slate-800">
-                    <img src="images/mirror-stlucia-patriot.jpg" alt="National Day Sovereign Echoes of Helen Zone" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent flex flex-col justify-end p-5">
-                        <span class="text-[9px] uppercase font-bold text-[#D4AF37] tracking-wider">Theme Portal</span>
-                        <h4 class="text-sm font-bold text-white mt-1">Echoes of Helen</h4>
-                    </div>
-                </div>
-
-                <!-- 7. LUCELEC Corporate Gala -->
-                <div class="group relative rounded-2xl overflow-hidden aspect-[3/4] bg-slate-900 border border-slate-800">
-                    <img src="images/event-lucelec-gala.jpg" alt="LUCELEC Gala Dining & Balloon Backdrop" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent flex flex-col justify-end p-5">
-                        <span class="text-[9px] uppercase font-bold text-[#D4AF37] tracking-wider">Gala Decor</span>
-                        <h4 class="text-sm font-bold text-white mt-1">LUCELEC Gala Dining</h4>
-                    </div>
-                </div>
-
-                <!-- 8. Christmas Candy Box -->
-                <div class="group relative rounded-2xl overflow-hidden aspect-[3/4] bg-slate-900 border border-slate-800">
-                    <img src="images/mirror-christmas-box.jpg" alt="Holiday Festive Candy Cane Mirror Zone" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent flex flex-col justify-end p-5">
-                        <span class="text-[9px] uppercase font-bold text-[#D4AF37] tracking-wider">Seasonal Theme</span>
-                        <h4 class="text-sm font-bold text-white mt-1">Holiday Wonderland</h4>
-                    </div>
-                </div>
-
-            </div>
+    <section id="services" class="sec">
+      <div class="wrap">
+        <h2>Our signature services</h2>
+        <div class="lead-svc">
+          <video controls muted loop playsinline preload="none" poster="images/web/mirror-experience-1-poster.webp" width="464" height="832" aria-label="Walk-through of a gold mirror photo zone">
+            <source src="videos/mirror-loop.mp4" type="video/mp4">
+          </video>
+          <div>
+            <h3>Mirror Photo Zone</h3>
+            <p>Step inside and the room goes on forever. Choose an enclosed Infinity Mirror Box or an Open-Frame Light Cube, then make it yours with a custom interior theme, neon quotes, your branding and floor-to-ceiling lighting.</p>
+            <p class="price">Starts at XCD $1,500</p>
+            <a class="btn line" href="#book" data-service="Mirror Photo Zone (starts $1,500)">Ask about a mirror zone</a>
+          </div>
         </div>
+        <div class="svcs">
+          <article>
+            <div class="pic"><img src="images/web/photobooth-kiosk-480.webp" srcset="images/web/photobooth-kiosk-480.webp 480w" sizes="(min-width:800px) 30vw, 100vw" width="481" height="642" alt="Two touchscreen photo booths with colourful light rings" decoding="async" loading="lazy"></div>
+            <h3>Touch Screen Photo Booth</h3>
+            <p>Freestanding kiosks with animated ring lights and HD touch displays. Guests share instantly by QR code or SMS, and you can add prints on site.</p>
+            <p class="price">Starts at XCD $1,000</p>
+            <a class="more" href="#book" data-service="Touch Screen Photo Booth (starts $1,000)">Ask about a photo booth<svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></a>
+          </article>
+          <article>
+            <div class="pic"><img src="images/web/event-gros-islet-awards-1440.webp" srcset="images/web/event-gros-islet-awards-480.webp 480w, images/web/event-gros-islet-awards-960.webp 960w, images/web/event-gros-islet-awards-1440.webp 1440w" sizes="(min-width:800px) 30vw, 100vw" width="4032" height="3024" alt="Black and gold balloon garland around a Gros Islet Youth Awards backdrop" decoding="async" loading="lazy"></div>
+            <h3>Balloon Garlands &amp; Walls</h3>
+            <p>Organic garlands, step-and-repeat frames and stage backdrops in your corporate or party colours.</p>
+            <p class="price">Quoted to the size of your event</p>
+            <a class="more" href="#book" data-service="Bespoke Balloon Garlands &amp; Backdrops">Ask about garlands<svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></a>
+          </article>
+          <article>
+            <div class="pic"><img src="images/web/event-lucelec-gala-960.webp" srcset="images/web/event-lucelec-gala-480.webp 480w, images/web/event-lucelec-gala-960.webp 960w" sizes="(min-width:800px) 30vw, 100vw" width="960" height="1280" alt="Navy and gold dining table in front of a balloon backdrop" decoding="async" loading="lazy"></div>
+            <h3>Full Event Decor</h3>
+            <p>The whole venue, styled: dining runners, centrepiece lighting, stage archways and corporate activations.</p>
+            <p class="price">Tailored proposal</p>
+            <a class="more" href="#book" data-service="Full VIP Event Decor Package">Ask about event decor<svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></a>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <!-- Pricing Packages Section -->
-    <section id="pricing" class="py-24 bg-[#0F172A] border-t border-slate-800">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="text-center max-w-2xl mx-auto mb-16 space-y-2">
-                <span class="text-xs font-bold uppercase tracking-widest text-[#D4AF37]">Transparent Rates</span>
-                <h2 class="font-luxury text-3xl sm:text-4xl font-bold text-white">Investment Packages</h2>
-                <p class="text-slate-400 text-xs sm:text-sm">Clear pricing for Saint Lucia events. All packages include delivery, setup, and on-site event coordination.</p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                
-                <!-- Package 1: Touch Screen Photo Booth -->
-                <div class="bg-slate-900 rounded-3xl p-8 border border-slate-800 flex flex-col justify-between space-y-6">
-                    <div>
-                        <div class="text-xs uppercase font-bold tracking-wider text-slate-400">Interactive Booth</div>
-                        <h3 class="font-luxury text-2xl font-bold text-white mt-1">Touch Screen Photo Booth</h3>
-                        <p class="text-xs text-slate-400 mt-2">Sleek halo kiosk with RGB lighting, digital transfers, and optional on-site physical prints.</p>
-                        
-                        <div class="mt-6 pt-6 border-t border-slate-800">
-                            <span class="text-3xl font-extrabold text-[#D4AF37] font-luxury">Starts at XCD $1,000</span>
-                        </div>
-
-                        <ul class="text-xs text-slate-300 space-y-3 mt-6">
-                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#D4AF37]"></i> Touch screen interface & RGB light ring</li>
-                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#D4AF37]"></i> Instant digital delivery (QR code & SMS)</li>
-                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#D4AF37]"></i> <strong>Physical printed photos option available</strong></li>
-                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#D4AF37]"></i> Dedicated on-site booth attendant</li>
-                        </ul>
-                    </div>
-
-                    <a href="#book" class="w-full py-4 bg-slate-800 hover:bg-slate-700 text-white text-xs font-bold uppercase tracking-wider text-center rounded-xl transition border border-slate-700">
-                        Select Photo Booth
-                    </a>
-                </div>
-
-                <!-- Package 2: Signature Infinity Mirror Box -->
-                <div class="bg-gradient-to-b from-slate-900 to-[#131d38] rounded-3xl p-8 border-2 border-[#D4AF37] flex flex-col justify-between space-y-6 relative gold-glow">
-                    <span class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-[#D4AF37] text-[#07090E] text-[10px] font-extrabold uppercase tracking-widest px-4 py-1 rounded-full shadow-lg">
-                        Signature VIP Choice
-                    </span>
-
-                    <div>
-                        <div class="text-xs uppercase font-bold tracking-wider text-[#D4AF37]">Immersive Experience</div>
-                        <h3 class="font-luxury text-2xl font-bold text-white mt-1">Mirror Photo Zone / Box</h3>
-                        <p class="text-xs text-slate-300 mt-2">Enclosed Infinity Mirror Box or Open-Frame Light Cube tailored with your theme.</p>
-                        
-                        <div class="mt-6 pt-6 border-t border-slate-800">
-                            <span class="text-3xl font-extrabold text-[#D4AF37] font-luxury">Starts at XCD $1,500</span>
-                        </div>
-
-                        <ul class="text-xs text-slate-200 space-y-3 mt-6">
-                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#D4AF37]"></i> Infinity reflection box or open light stage</li>
-                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#D4AF37]"></i> 100% customizable theme & internal decor</li>
-                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#D4AF37]"></i> LED tube lighting & mirror platform floor</li>
-                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#D4AF37]"></i> Corporate branding / neon signs integration</li>
-                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#D4AF37]"></i> Full turnkey setup & technical crew</li>
-                        </ul>
-                    </div>
-
-                    <a href="#book" class="w-full py-4 bg-[#D4AF37] hover:bg-[#F59E0B] text-[#07090E] text-xs font-extrabold uppercase tracking-widest text-center rounded-xl shadow-xl transition">
-                        Select Mirror Box
-                    </a>
-                </div>
-
-                <!-- Package 3: Custom Gala & Garland Production -->
-                <div class="bg-slate-900 rounded-3xl p-8 border border-slate-800 flex flex-col justify-between space-y-6">
-                    <div>
-                        <div class="text-xs uppercase font-bold tracking-wider text-slate-400">Galas & Large Events</div>
-                        <h3 class="font-luxury text-2xl font-bold text-white mt-1">Bespoke Decor & Garlands</h3>
-                        <p class="text-xs text-slate-400 mt-2">Grand organic balloon garlands, step-and-repeat arches, and full venue styling.</p>
-                        
-                        <div class="mt-6 pt-6 border-t border-slate-800">
-                            <span class="text-3xl font-extrabold text-[#D4AF37] font-luxury">Custom Quote</span>
-                        </div>
-
-                        <ul class="text-xs text-slate-300 space-y-3 mt-6">
-                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#D4AF37]"></i> Multi-tier organic balloon garlands & walls</li>
-                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#D4AF37]"></i> Custom stage arches & award backdrops</li>
-                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#D4AF37]"></i> Photo Booth + Mirror Zone bundle discounts</li>
-                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#D4AF37]"></i> On-site styling & post-event teardown</li>
-                        </ul>
-                    </div>
-
-                    <a href="#book" class="w-full py-4 bg-slate-800 hover:bg-slate-700 text-white text-xs font-bold uppercase tracking-wider text-center rounded-xl transition border border-slate-700">
-                        Request Custom Proposal
-                    </a>
-                </div>
-
-            </div>
+    <section id="portfolio" class="sec">
+      <div class="wrap">
+        <div class="head">
+          <h2>Signature installations</h2>
+          <p>Real photos from private parties, corporate activations and galas across Saint Lucia. Select one to see it in full.</p>
+          <div class="arrows"><button type="button" class="ctl" data-dir="-1" aria-label="Scroll photos back"><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg></button><button type="button" class="ctl" data-dir="1" aria-label="Scroll photos forward"><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg></button></div>
         </div>
+        </div>
+      <ul class="rail">
+        <li class=""><button type="button" class="shot" data-full="images/web/butterfly-mirror-zone-720.webp"><img src="images/web/butterfly-mirror-zone-720.webp" srcset="images/web/butterfly-mirror-zone-480.webp 480w, images/web/butterfly-mirror-zone-720.webp 720w" sizes="(min-width:800px) 320px, 64vw" width="720" height="1280" alt="Open light cube with a large butterfly artwork reflected in its mirror floor" decoding="async" loading="lazy"><span class="cap"><strong>Open-Frame Light Cube</strong><span>Butterfly centrepiece for Bank of Saint Lucia</span></span></button></li>
+        <li class="wide"><button type="button" class="shot" data-full="images/web/event-gros-islet-awards-1440.webp"><img src="images/web/event-gros-islet-awards-1440.webp" srcset="images/web/event-gros-islet-awards-480.webp 480w, images/web/event-gros-islet-awards-960.webp 960w, images/web/event-gros-islet-awards-1440.webp 1440w" sizes="(min-width:800px) 580px, 85vw" width="4032" height="3024" alt="Black and gold balloon garland around a Gros Islet Youth Awards backdrop" decoding="async" loading="lazy"><span class="cap"><strong>Gros Islet Youth Awards</strong><span>Black and chrome gold garland, step-and-repeat wall</span></span></button></li>
+        <li class=""><button type="button" class="shot" data-full="images/web/mirror-glam-couple-960.webp"><img src="images/web/mirror-glam-couple-960.webp" srcset="images/web/mirror-glam-couple-480.webp 480w, images/web/mirror-glam-couple-960.webp 960w" sizes="(min-width:800px) 320px, 64vw" width="979" height="1471" alt="A couple posing among disco balls and silver balloons" decoding="async" loading="lazy"><span class="cap"><strong>Glitter &amp; Glam Gala</strong><span>Mirror zone</span></span></button></li>
+        <li class=""><button type="button" class="shot" data-full="images/web/photobooth-kiosk-480.webp"><img src="images/web/photobooth-kiosk-480.webp" srcset="images/web/photobooth-kiosk-480.webp 480w" sizes="(min-width:800px) 320px, 64vw" width="481" height="642" alt="Two touchscreen photo booths with colourful light rings" decoding="async" loading="lazy"><span class="cap"><strong>RGB Halo Stations</strong><span>Touchscreen photo booths</span></span></button></li>
+        <li class=""><button type="button" class="shot" data-full="images/web/mirror-bosl-nexus-960.webp"><img src="images/web/mirror-bosl-nexus-960.webp" srcset="images/web/mirror-bosl-nexus-480.webp 480w, images/web/mirror-bosl-nexus-960.webp 960w" sizes="(min-width:800px) 320px, 64vw" width="960" height="1280" alt="Mirror box with gold stars and black and gold balloons" decoding="async" loading="lazy"><span class="cap"><strong>BOSL Nexus Event</strong><span>Corporate mirror box</span></span></button></li>
+        <li class=""><button type="button" class="shot" data-full="images/web/mirror-stlucia-patriot-960.webp"><img src="images/web/mirror-stlucia-patriot-960.webp" srcset="images/web/mirror-stlucia-patriot-480.webp 480w, images/web/mirror-stlucia-patriot-960.webp 960w" sizes="(min-width:800px) 320px, 64vw" width="960" height="1280" alt="Mirror box in blue, yellow, black and white at night" decoding="async" loading="lazy"><span class="cap"><strong>Echoes of Helen</strong><span>National Day theme</span></span></button></li>
+        <li class=""><button type="button" class="shot" data-full="images/web/event-lucelec-gala-960.webp"><img src="images/web/event-lucelec-gala-960.webp" srcset="images/web/event-lucelec-gala-480.webp 480w, images/web/event-lucelec-gala-960.webp 960w" sizes="(min-width:800px) 320px, 64vw" width="960" height="1280" alt="Navy and gold dining table in front of a Men’s Day balloon backdrop" decoding="async" loading="lazy"><span class="cap"><strong>LUCELEC Men’s Day</strong><span>Dining and balloon backdrop</span></span></button></li>
+        <li class=""><button type="button" class="shot" data-full="images/web/mirror-christmas-box-960.webp"><img src="images/web/mirror-christmas-box-960.webp" srcset="images/web/mirror-christmas-box-480.webp 480w, images/web/mirror-christmas-box-960.webp 960w" sizes="(min-width:800px) 320px, 64vw" width="960" height="1280" alt="Mirror box with red balloons, candy canes and presents" decoding="async" loading="lazy"><span class="cap"><strong>Holiday Wonderland</strong><span>Seasonal mirror box</span></span></button></li>
+        <li class=""><button type="button" class="shot" data-full="images/web/music-mirror-zone-960.webp"><img src="images/web/music-mirror-zone-960.webp" srcset="images/web/music-mirror-zone-480.webp 480w, images/web/music-mirror-zone-960.webp 960w" sizes="(min-width:800px) 320px, 64vw" width="960" height="1280" alt="Mirror box decorated with gold sheet music and musical notes" decoding="async" loading="lazy"><span class="cap"><strong>Music Mirror Box</strong><span>Custom sheet-music theme</span></span></button></li>
+      </ul>
     </section>
 
-    <!-- Booking Section with direct WhatsApp Dispatch to 17585208396 -->
-    <section id="book" class="py-24 bg-[#07090E] text-white">
-        <div class="max-w-4xl mx-auto px-6">
-            <div class="text-center space-y-3 mb-12">
-                <span class="text-xs uppercase font-bold tracking-widest text-[#D4AF37]">Direct Inquiries</span>
-                <h2 class="font-luxury text-3xl sm:text-5xl font-bold">Reserve With Refined Art Solutions</h2>
-                <p class="text-slate-400 text-xs sm:text-sm">Submit your event details below to dispatch directly to WhatsApp (+1 758 520-8396) for rapid date confirmation.</p>
-            </div>
-
-            <div class="bg-slate-900/90 p-8 sm:p-12 rounded-3xl border border-slate-800 shadow-2xl">
-                <div id="formStatus" class="hidden mb-6 p-4 rounded-xl text-xs font-semibold text-center"></div>
-
-                <form id="bookingForm" class="space-y-6" action="https://formspree.io/f/xwloovkl" method="POST" data-formspree="true">
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                        <div>
-                            <label class="block text-xs uppercase tracking-wider text-slate-400 font-semibold mb-2">Your Name / Organization *</label>
-                            <input type="text" id="custName" required placeholder="e.g. Alicia Joseph / Corporate Host" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-[#D4AF37]" name="custname">
-                        </div>
-                        <div>
-                            <label class="block text-xs uppercase tracking-wider text-slate-400 font-semibold mb-2">Phone / WhatsApp Number *</label>
-                            <input type="tel" id="custPhone" required placeholder="+1 (758) 520-8396" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-[#D4AF37]" name="custphone">
-                        </div>
-                    </div>
-
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                        <div>
-                            <label class="block text-xs uppercase tracking-wider text-slate-400 font-semibold mb-2">Primary Service *</label>
-                            <select id="serviceType" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-[#D4AF37]" name="servicetype">
-                                <option value="Mirror Photo Zone (starts $1,500)">Mirror Photo Zone / Infinity Box (Starts $1,500)</option>
-                                <option value="Touch Screen Photo Booth (starts $1,000)">Touch Screen Photo Booth (Starts $1,000)</option>
-                                <option value="Photo Booth with Physical Prints">Photo Booth WITH Physical Photo Prints</option>
-                                <option value="Bespoke Balloon Garlands & Backdrops">Bespoke Balloon Garlands & Backdrops</option>
-                                <option value="Open-Frame Light Cube Custom Stage">Open-Frame Light Cube Custom Stage</option>
-                                <option value="Full VIP Event Decor Package">Full VIP Event Decor Package</option>
-                            </select>
-                        </div>
-                        <div>
-                            <label class="block text-xs uppercase tracking-wider text-slate-400 font-semibold mb-2">Do You Want Physical Printed Photos?</label>
-                            <select id="printsOption" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-[#D4AF37]" name="printsoption">
-                                <option value="Digital Sharing Only">Digital Only (Instant QR / SMS / AirDrop)</option>
-                                <option value="Yes - Include Physical Photo Prints">Yes - Include On-Site Physical Prints</option>
-                                <option value="Not Sure - Give me options">Not Sure - Please provide options</option>
-                            </select>
-                        </div>
-                    </div>
-
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                        <div>
-                            <label class="block text-xs uppercase tracking-wider text-slate-400 font-semibold mb-2">Event Date *</label>
-                            <input type="date" id="eventDate" required class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-[#D4AF37]" name="eventdate">
-                        </div>
-                        <div>
-                            <label class="block text-xs uppercase tracking-wider text-slate-400 font-semibold mb-2">Event Location / Venue</label>
-                            <input type="text" id="eventVenue" placeholder="e.g. Bay Gardens Hotel, Gros Islet, Private Villa" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-[#D4AF37]" name="eventvenue">
-                        </div>
-                    </div>
-
-                    <div>
-                        <label class="block text-xs uppercase tracking-wider text-slate-400 font-semibold mb-2">Theme, Custom Branding or Color Palette</label>
-                        <textarea id="eventNotes" rows="3" placeholder="Describe your colors, corporate logos, custom backdrop preferences, or special requests..." class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-[#D4AF37]" name="eventnotes"></textarea>
-                    </div>
-
-                    <button type="submit" id="submitBtn" class="w-full py-4 bg-[#D4AF37] hover:bg-[#F59E0B] text-[#07090E] font-extrabold uppercase tracking-widest text-xs rounded-xl shadow-xl transition flex items-center justify-center gap-2">
-                        <i class="fa-brands fa-whatsapp text-lg"></i>
-                        <span>Confirm & Send Booking to WhatsApp (+1 758 520-8396)</span>
-                    </button>
-                  <input type="hidden" name="_subject" value="New Inquiry — Refined Art Solutions">
-</form>
-            </div>
+    <section id="pricing" class="sec">
+      <div class="wrap">
+        <div class="head">
+          <h2>Packages and pricing</h2>
+          <p>Every package includes delivery, setup and on-site event coordination.</p>
         </div>
+        <div class="plans">
+          <article class="plan">
+            <h3>Touch Screen Photo Booth</h3>
+            <p class="amt"><span>Starts at</span> XCD $1,000</p>
+            <ul>
+              <li><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Touch screen interface and RGB light ring</li>
+              <li><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Instant digital delivery by QR code and SMS</li>
+              <li><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Physical printed photos available</li>
+              <li><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Dedicated on-site booth attendant</li>
+            </ul>
+            <a class="btn line" href="#book" data-service="Touch Screen Photo Booth (starts $1,000)">Select photo booth</a>
+          </article>
+          <article class="plan top">
+            <h3>Mirror Photo Zone</h3>
+            <p class="amt"><span>Starts at</span> XCD $1,500</p>
+            <ul>
+              <li><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Infinity mirror box or open light cube</li>
+              <li><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>100% customizable theme and interior decor</li>
+              <li><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>LED tube lighting and mirror platform floor</li>
+              <li><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Corporate branding and neon signs</li>
+              <li><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Full turnkey setup and technical crew</li>
+            </ul>
+            <a class="btn gold" href="#book" data-service="Mirror Photo Zone (starts $1,500)">Select mirror zone</a>
+          </article>
+          <article class="plan">
+            <h3>Bespoke Decor &amp; Garlands</h3>
+            <p class="amt">Custom quote</p>
+            <ul>
+              <li><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Multi-tier organic balloon garlands and walls</li>
+              <li><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Custom stage arches and award backdrops</li>
+              <li><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Photo booth and mirror zone bundle discounts</li>
+              <li><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>On-site styling and post-event teardown</li>
+            </ul>
+            <a class="btn line" href="#book" data-service="Bespoke Balloon Garlands &amp; Backdrops">Request a proposal</a>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <!-- Footer with All Verified Social Links -->
-    <footer id="contact" class="bg-[#04060A] border-t border-slate-800/80 pt-16 pb-12 px-6 text-slate-400 text-xs">
-        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 pb-12 border-b border-slate-900">
-            <div>
-                <h3 class="font-luxury text-xl font-bold text-white mb-2">Refined Art Solutions</h3>
-                <p class="text-slate-400 leading-relaxed max-w-sm">
-                    Saint Lucia's premier experiential event design studio. Specializing in luxury Mirror Photo Zones, Touchscreen Photo Booths, on-site photo printing, and bespoke balloon garlands.
-                </p>
-                <div class="flex items-center gap-3 mt-4">
-                    <a href="https://instagram.com/refinedart758" target="_blank" title="Instagram" class="w-9 h-9 rounded-full bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-300 hover:text-[#D4AF37] transition">
-                        <i class="fa-brands fa-instagram"></i>
-                    </a>
-                    <a href="https://www.tiktok.com/@refinedart758" target="_blank" title="TikTok" class="w-9 h-9 rounded-full bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-300 hover:text-[#D4AF37] transition">
-                        <i class="fa-brands fa-tiktok"></i>
-                    </a>
-                    <a href="https://www.facebook.com/people/Fine-Art-758/100063749455320/" target="_blank" title="Facebook" class="w-9 h-9 rounded-full bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-300 hover:text-[#D4AF37] transition">
-                        <i class="fa-brands fa-facebook-f"></i>
-                    </a>
-                    <a href="https://wa.me/17585208396" target="_blank" title="WhatsApp" class="w-9 h-9 rounded-full bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-300 hover:text-emerald-400 transition">
-                        <i class="fa-brands fa-whatsapp"></i>
-                    </a>
-                </div>
-            </div>
-
-            <div class="space-y-2.5">
-                <h4 class="font-bold text-white uppercase tracking-wider text-xs mb-3">Direct Inquiries & Socials</h4>
-                <p><i class="fa-brands fa-whatsapp text-emerald-400 mr-2 text-sm"></i> WhatsApp: <a href="https://wa.me/17585208396" target="_blank" class="hover:underline text-white font-semibold">+1 (758) 520-8396</a></p>
-                <p><i class="fa-brands fa-instagram text-pink-400 mr-2 text-sm"></i> Instagram: <a href="https://instagram.com/refinedart758" target="_blank" class="hover:underline text-white">@refinedart758</a></p>
-                <p><i class="fa-brands fa-tiktok text-cyan-400 mr-2 text-sm"></i> TikTok: <a href="https://www.tiktok.com/@refinedart758" target="_blank" class="hover:underline text-white">@refinedart758</a></p>
-                <p><i class="fa-brands fa-facebook text-blue-500 mr-2 text-sm"></i> Facebook: <a href="https://www.facebook.com/people/Fine-Art-758/100063749455320/" target="_blank" class="hover:underline text-white">Fine Art 758</a></p>
-                <p><i class="fa-solid fa-location-dot text-[#D4AF37] mr-2"></i> Island-Wide Service: Saint Lucia</p>
-            </div>
-
-            <div class="space-y-2">
-                <h4 class="font-bold text-white uppercase tracking-wider text-xs mb-3">Core Offerings & Pricing</h4>
-                <p>• Mirror Photo Zone / Infinity Box (Starts $1,500)</p>
-                <p>• Touch Screen Photo Booth (Starts $1,000)</p>
-                <p>• Physical Printed Photo Add-Ons</p>
-                <p>• Custom Balloon Garlands & Backdrops</p>
-                <p>• Open-Frame Illuminated Cube Stages</p>
-            </div>
+    <section id="book" class="sec">
+      <div class="wrap book">
+        <div>
+          <h2>Reserve your date</h2>
+          <p>Tell us about your event and we’ll get back to you to confirm availability.</p>
+          <p>Prefer to chat? <a href="https://wa.me/17585208396" target="_blank" rel="noopener">Message us on WhatsApp</a> at <span class="nb">+1 (758) 520-8396</span>.</p>
         </div>
+        <form id="bookingForm" action="https://formspree.io/f/xwloovkl" method="POST" data-formspree="true">
+          <p class="note">Fields marked * are required.</p>
+          <div class="f"><label for="custName">Your name or organization *</label>
+            <input type="text" id="custName" name="custname" autocomplete="name" required></div>
+          <div class="f"><label for="custPhone">Phone or WhatsApp number *</label>
+            <input type="tel" id="custPhone" name="custphone" autocomplete="tel" required></div>
+          <div class="f"><label for="serviceType">Primary service *</label>
+            <select id="serviceType" name="servicetype" required>
+              <option value="Mirror Photo Zone (starts $1,500)">Mirror Photo Zone / Infinity Box</option>
+              <option value="Touch Screen Photo Booth (starts $1,000)">Touch Screen Photo Booth</option>
+              <option value="Photo Booth with Physical Prints">Photo Booth with Physical Prints</option>
+              <option value="Bespoke Balloon Garlands &amp; Backdrops">Bespoke Balloon Garlands &amp; Backdrops</option>
+              <option value="Open-Frame Light Cube Custom Stage">Open-Frame Light Cube Custom Stage</option>
+              <option value="Full VIP Event Decor Package">Full VIP Event Decor Package</option>
+            </select></div>
+          <div class="f"><label for="printsOption">Would you like printed photos?</label>
+            <select id="printsOption" name="printsoption">
+              <option value="Digital Sharing Only">Digital only (QR / SMS / AirDrop)</option>
+              <option value="Yes - Include Physical Photo Prints">Yes, include on-site prints</option>
+              <option value="Not Sure - Give me options">Not sure, please give me options</option>
+            </select></div>
+          <div class="f"><label for="eventDate">Event date *</label>
+            <input type="date" id="eventDate" name="eventdate" required></div>
+          <div class="f"><label for="eventVenue">Event location or venue</label>
+            <input type="text" id="eventVenue" name="eventvenue" placeholder="e.g. hotel, town or private villa"></div>
+          <div class="f full"><label for="eventNotes">Theme, branding or colours</label>
+            <textarea id="eventNotes" name="eventnotes" rows="4" placeholder="Colours, logos, backdrop ideas or special requests"></textarea></div>
+          <input type="hidden" name="_subject" value="New Inquiry — Refined Art Solutions">
+          <button type="submit" id="submitBtn" class="btn gold full">Send booking inquiry</button>
+          <p class="formspree-status full" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
 
-        <div class="max-w-7xl mx-auto pt-8 flex flex-col sm:flex-row justify-between items-center text-slate-600 gap-4">
-            <p>© 2026 Refined Art Solutions. All Rights Reserved. Saint Lucia.</p>
-            <p>Crafted by Cody</p>
-        </div>
-    </footer>
+  <footer id="contact" class="foot">
+    <div class="wrap foot-in">
+      <div>
+        <p class="mark">Refined Art Solutions</p>
+        <p>Mirror photo zones, photo booths, balloon garlands and event decor. Island-wide service in Saint Lucia.</p>
+      </div>
+      <ul class="social">
+        <li><a href="https://wa.me/17585208396" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" class="i brand" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>+1 (758) 520-8396</a></li>
+        <li><a href="https://instagram.com/refinedart758" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" class="i brand" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>Instagram @refinedart758</a></li>
+        <li><a href="https://www.tiktok.com/@refinedart758" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" class="i brand" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>TikTok @refinedart758</a></li>
+        <li><a href="https://www.facebook.com/people/Fine-Art-758/100063749455320/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" class="i brand" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg>Facebook Fine Art 758</a></li>
+      </ul>
+    </div>
+    <div class="wrap legal"><p>© 2026 Refined Art Solutions. All rights reserved.</p><p>Crafted by Cody</p></div>
+  </footer>
 
-    <!-- WhatsApp Dispatch Logic to 17585208396 -->
-    <!-- Removed legacy WhatsApp form redirect script -->
+  <dialog id="viewer" aria-label="Photo viewer">
+    <button type="button" class="ctl close" aria-label="Close"><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg></button>
+    <button type="button" class="ctl prev" aria-label="Previous photo"><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg></button>
+    <figure><img alt=""><figcaption></figcaption></figure>
+    <button type="button" class="ctl next" aria-label="Next photo"><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg></button>
+  </dialog>
 
-<script>
-document.querySelectorAll('form[data-formspree="true"]').forEach(form => {
-  form.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    e.stopImmediatePropagation();
-    const btn = form.querySelector('[type="submit"]');
-    const origText = btn ? btn.textContent : '';
-    if (btn) { btn.disabled = true; btn.textContent = 'Sending...'; }
-
-    let statusEl = form.querySelector('.formspree-status');
-    if (!statusEl) {
-      statusEl = document.createElement('p');
-      statusEl.className = 'formspree-status mt-3 text-sm font-medium';
-      form.appendChild(statusEl);
-    }
-
-    try {
-      const res = await fetch(form.action, {
-        method: 'POST',
-        body: new FormData(form),
-        headers: { 'Accept': 'application/json' }
-      });
-      if (res.ok) {
-        statusEl.style.color = '#10b981';
-        statusEl.textContent = 'Thank you! Your inquiry has been sent to Refined Art Solutions.';
-        form.reset();
-      } else {
-        const data = await res.json().catch(() => ({}));
-        statusEl.style.color = '#ef4444';
-        statusEl.textContent = data.errors ? data.errors.map(err => err.message).join(', ') : 'Submission failed. Please try again or email kay@refinedartsolutions.com.';
-      }
-    } catch {
-      statusEl.style.color = '#ef4444';
-      statusEl.textContent = 'Network error. Please try again or email kay@refinedartsolutions.com.';
-    } finally {
-      if (btn) { btn.disabled = false; btn.textContent = origText; }
-    }
-  }, true);
-});
-</script>
+  <script src="assets/site.js" defer></script>
 </body>
 </html>
